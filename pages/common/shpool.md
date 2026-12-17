@@ -16,6 +16,10 @@
 
 `shpool detach`
 
+- Detach from the current session using the default keybinding:
+
+`<Ctrl Space><Ctrl q>`
+
 - Detach from a session:
 
 `shpool detach {{session_name}}`
